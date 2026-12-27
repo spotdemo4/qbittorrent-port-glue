@@ -17,14 +17,14 @@ wheels = [
 
 [[package]]
 name = "basedpyright"
-version = "1.40.2"
+version = "1.40.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "nodejs-wheel-binaries" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3a/36/1cf637b15704e4c1f09f8bcc48ab3bfaff089e7466565bd34d8d1dcc03e9/basedpyright-1.40.2.tar.gz", hash = "sha256:d4db36d095230379acc66c7e5fba7e4b50ca902f6e803d696782dd031cb8d7d7", size = 25559682, upload-time = "2026-10-04T11:28:30.415Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ef/81/be5191b13172345ccc2051a15c850a646c827c19bd52bbeba027ff14610d/basedpyright-1.40.3.tar.gz", hash = "sha256:f8edcf70d7b0b22c2d15a0adf93fc5638b321b56fce9edb4514132c20cccc07b", size = 25613696, upload-time = "2026-12-23T11:52:53.767Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/de/53/0031b22e118264a57a3b64dfc0c8f0659b81af5bccd419ac62933013c601/basedpyright-1.40.2-py3-none-any.whl", hash = "sha256:3a53aeb93a86675ded0e12bc27bd8476c1742356de07ad8cab67bff18110c690", size = 13694487, upload-time = "2026-10-04T11:28:26.271Z" },
+    { url = "https://files.pythonhosted.org/packages/95/53/2dcb03b2e94448588a1df2c37538426b543478c195d9a6e5814bd03375da/basedpyright-1.40.3-py3-none-any.whl", hash = "sha256:ead5357f9b30f372479ef0f281d2cd386275a109d14f3ed1bfafff37dd5ed718", size = 13749137, upload-time = "2026-12-23T11:52:50.993Z" },
 ]
 
 [[package]]
@@ -166,16 +166,16 @@ wheels = [
 
 [[package]]
 name = "qbittorrent-api"
-version = "2026.11.0"
+version = "2026.12.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
     { name = "requests" },
     { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/cf/56/66134d5013c0f1a9f9a313bdb6d5b69712e4f9e324af1ed976c4c29dee50/qbittorrent_api-2026.11.0.tar.gz", hash = "sha256:dca07273d40b8cab139320ce03f06c7c879f81359e2578f89eb91a736dbf14d8", size = 1466001, upload-time = "2026-11-25T05:31:13.004Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7b/51/d76912ccd92523f21c095d3215b4c66bfe80f36e77fafba7ed252d3a4bb9/qbittorrent_api-2026.12.1.tar.gz", hash = "sha256:a786c99f1e631c0e7af434a47b56ebb49be65ffcd4f81313c43a975a964d1ab9", size = 1466661, upload-time = "2026-12-25T00:00:35.752Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/13/2d/03467246a64ff7bf26099f4afa4fa5880cdefcabd49b50fa3e3c072e0644/qbittorrent_api-2026.11.0-py3-none-any.whl", hash = "sha256:c4ba7e5f24ebbe0a7232f8a11d77e3cb5dcddd38e8dc5a7b8defe8d986ea0199", size = 74164, upload-time = "2026-11-25T05:31:11.477Z" },
+    { url = "https://files.pythonhosted.org/packages/cb/a6/d7ac1b8ac097c37678595f257356f28947394c088fa06cd63fe1d42384e5/qbittorrent_api-2026.12.1-py3-none-any.whl", hash = "sha256:eddd812da8dbb0e1d7a31bdc84cfa7c6a93a52258ba3c522d387f17124677fc1", size = 74243, upload-time = "2026-12-25T00:00:34.003Z" },
 ]
 
 [[package]]
